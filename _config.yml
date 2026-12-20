@@ -20,7 +20,7 @@ markdown: kramdown
 future: true
 highlighter: rouge
 github: [metadata]
-exclude: [README.md, CLAUDE.md]
+exclude: [README.md, CLAUDE.md, "CLAUDE-SECURITY-*"]
 
 category_slugs:
   engineering: "エンジニアリング"
